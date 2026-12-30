@@ -6,6 +6,7 @@ const template=load('template.html');
 const client=radar({});
 const day='2027-01-01', now=Date.parse(day+'T10:01:00+03:00');
 const sample={date:day,news:{dunya:[day+'|Başlık|Bülten & <metin>','2026-12-31|Dün|Önceki akşam'],turkiye:[day+'|Başlık|Aynı olay']},watch:['Başlık','Başlık']};
+sample.ports=[day+'T09:00',85,75,45,30,30,25,15,15];
 const baseline=client.prepare(sample,day,now);
 assert.equal(baseline.stories,2);
 assert.equal(baseline.watch,1);
@@ -16,6 +17,7 @@ const p=client.prepare({date:day,prices:{xau:quote(3000),xag:quote(30),gram:quot
 assert.equal(p.stories,2);
 assert.equal(p.ignored.length,4);
 let html=client.render(template,p.issue,['2026-12-31']);
+assert(html.includes('width:85%'));
 assert(html.includes('100,00 <small>kat'));
 assert(html.includes('Bülten &amp; &lt;metin&gt;'));
 assert(html.includes('reports/RADAR_2026-12-31.html'));

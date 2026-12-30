@@ -30,7 +30,7 @@ function prepare(input,day,now,old=null) {
       // Format [price, YYYY-MM-DDTHH:MM[:SS], "ok", instrument if Brent].
       const [value,time,verified,series]=Array.isArray(quote)?quote:[];
       if(!Number.isFinite(value)||value<=0||verified!=='ok'||typeof time!=='string'||
-         !time.startsWith(day+'T')||!/T(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/.test(time.slice(10))||
+         !time.startsWith(day+'T')||!/^T(?:[01]\d|2[0-3]):[0-5]\d(?::[0-5]\d)?$/.test(time.slice(10))||
          time.length>19||!Number.isFinite(Date.parse(time+'+03:00'))||Date.parse(time+'+03:00')>now||
          (key==='brent'&&!/^(?:UKOIL|BRN[FGHJKMNQUVXZ]\d{4})$/.test(series))){
         ignored.push(key+': fiyat, zaman, seri veya teyit geçersiz');continue;
@@ -38,6 +38,13 @@ function prepare(input,day,now,old=null) {
       if(issue.prices[key] && issue.prices[key][1]>=time)continue;
       issue.prices[key]=[value,time,'ok',...(key==='brent'?[series]:[])];
     }
+  }
+  for(const item of [old?.ports,input.ports]){
+    if(!Array.isArray(item)||item.length!==9)continue;
+    const [stamp,...scores]=item;
+    if(typeof stamp==='string'&&stamp.startsWith(day+'T')&&/^\d{4}-\d\d-\d\dT(?:[01]\d|2[0-3]):[0-5]\d$/.test(stamp)
+      &&Date.parse(stamp+'+03:00')<=now&&scores.every(v=>Number.isInteger(v)&&v>=0&&v<=100)
+      &&(!issue.ports||issue.ports[0]<stamp))issue.ports=item;
   }
   const counts=groups.map(k=>issue.news[k].length);
   if(!seen.size || !Object.values(issue.news).flat().some(x=>x.slice(0,10)>=new Date(Date.parse(day)-86400000).toISOString().slice(0,10)))
@@ -67,6 +74,14 @@ function markets(prices) {
     group('Fiziki altın ve gümüş',physical)+group('Petrol ve akaryakıt',petrol);
 }
 
+function shipping(data) {
+  if (!data) return '';
+  const [t,...scores]=data;
+  const ports=['Hürmüz','Kerç','Babülmendep','İstanbul','Tayvan','Cebelitarık','Süveyş','Panama'];
+  const bars=ports.map((name,i)=>({name,n:scores[i]})).sort((a,b)=>b.n-a.n)
+    .map(({name,n})=>`<div class="port"><span>${name}</span><div class="track"><div class="fill ${n>=70?'red':n>=25?'amber':'green'}" style="width:${n}%"></div></div><b>${n}</b></div>`).join('');
+  return `<div class="data-grid" style="grid-template-columns:1fr"><div class="data-card"><h3>Deniz ticareti</h3><p class="data-sub">Geçişlerde aksama riski · ${t.slice(11,16)} TSİ</p><div class="chart"><h3>Risk endeksi / 100</h3>${bars}</div><p class="data-sub">Yüksek puan tek başına geçişin kapalı olduğunu göstermez.</p></div></div>`;
+}
 function render(template,issue,dates,archiveMode=false){
   const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
   const dt=(d,options={year:'numeric',month:'long',day:'numeric'})=>new Date(d+'T12:00:00Z').toLocaleDateString('tr-TR',{...options,timeZone:'Europe/Istanbul'});
@@ -79,7 +94,7 @@ function render(template,issue,dates,archiveMode=false){
   const news=groups.map(k=>{
     const count=cards[k].length;
     const body=cards[k].map(([d,h,b])=>`<article class="story"><time class="stamp" datetime="${d}">${dt(d,{day:'numeric',month:'long'})}</time><div class="story-head"><h3>${h}</h3></div><p>${b}</p></article>`).join('\n');
-    return `<section class="module" id="${k}"><header class="module-head"><div><h2>${labels[k]}</h2><p>${count} haber${count<10?' · '+(10-count)+' başlık henüz teyit edilemedi':''}</p></div></header><div class="story-grid">${body}</div></section>`;
+    return `<section class="module" id="${k}"><header class="module-head"><div><h2>${labels[k]}</h2><p>${count} haber${count<10?' · '+(10-count)+' başlık henüz teyit edilemedi':''}</p></div></header>${k==='ekonomi'?shipping(issue.ports):''}<div class="story-grid">${body}</div></section>`;
   }).join('\n');
   const path=d=>'reports/RADAR_'+d+'.html', url='https://ismtx3.github.io/radar/'+(archiveMode?path(day):'');
   const archive=[...new Set([day,...dates])].filter(d=>/^\d{4}-\d\d-\d\d$/.test(d)&&d<=day).sort().reverse().map(d=>`<a class="archive-entry" href="${archiveMode?'../':''}${path(d)}">${dt(d)}<span>Günlük RADAR</span></a>`).join('');
