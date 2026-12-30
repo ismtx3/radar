@@ -86,7 +86,69 @@
     "Kaliforniya’da dağ geçitlerinde kar nedeniyle yol kapanmaları ve kıyılarda taşkın uyarıları",
     "1 Ocak’ta ücretsiz tren seferleri ile Ankara’daki ek gece seferlerinde olası değişiklikler"
   ],
-  "prices": {},
+  "prices": {
+    "xau": [
+      3561.85,
+      "2026-12-30T10:27:48",
+      "ok"
+    ],
+    "gram": [
+      6020,
+      "2026-12-30T09:57:29",
+      "ok"
+    ],
+    "xag": [
+      41.44,
+      "2026-12-30T10:27:48",
+      "ok"
+    ],
+    "gumus": [
+      75.11,
+      "2026-12-30T10:27:47",
+      "ok"
+    ],
+    "ajda": [
+      56190,
+      "2026-12-30T09:57:29",
+      "ok"
+    ],
+    "resat": [
+      40440,
+      "2026-12-30T09:57:29",
+      "ok"
+    ],
+    "ceyrek": [
+      9820,
+      "2026-12-30T09:57:29",
+      "ok"
+    ],
+    "kg": [
+      75142.44,
+      "2026-12-30T10:27:47",
+      "ok"
+    ],
+    "brent": [
+      86,
+      "2026-12-30T09:49",
+      "ok",
+      "BRNH2027"
+    ],
+    "benzin": [
+      77.5,
+      "2026-12-30T10:16",
+      "ok"
+    ],
+    "motorin": [
+      89.3,
+      "2026-12-30T10:16",
+      "ok"
+    ],
+    "lpg": [
+      47.34,
+      "2026-12-30T10:16",
+      "ok"
+    ]
+  },
   "ports": [
     "2026-12-30T09:23",
     85,
