@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-31",
+  "news": {
+    "dunya": [
+      "2026-12-31|Rusya-Ukrayna ateşkesi yürürlüğe girdi|Yılbaşı nedeniyle ilan edilen 48 saatlik geçici ateşkes başladı. Uygulamanın cephe hattındaki saldırıların seyrini belirlemesi bekleniyor.",
+      "2026-12-31|Rusya ve Ukrayna esir takasının yeni aşamasını yaptı|Taraflar Belarus’ta 350’şer savaş esirini takas etti. ABD ve BAE’nin arabuluculuk sürecine katkı verdiği bildirildi.",
+      "2026-12-31|Husiler Riyad’daki ticaret kulesini hedef aldı|Suudi koalisyonu, Riyad’a yönelen balistik füzenin imha edildiğini açıkladı. İlk açıklamalarda can kaybı veya hasar bildirilmedi.",
+      "2026-12-31|ABD Küba saldırısı için Kongre’ye bildirim yaptı|Trump yönetimi, askeri operasyonu Savaş Yetkileri Yasası kapsamında Kongre’ye resmen bildirdi. Yeni saldırı ihtimali bölgesel gerilimi artırıyor.",
+      "2026-12-31|Doğu Kudüs’te arazi el koyma süresi uzatıldı|İsrail’in Nebi Samuel ve Beyt İksa köylerine ait 1.012 dönümlük araziye ilişkin kararı 2029 sonuna kadar uzattığı bildirildi.",
+      "2026-12-31|Sudan’da Al Jazeera kameramanı İHA saldırısında öldü|Ordu ile HDK arasındaki çatışmaların sürdüğü Sudan’da kameraman Ettayyib Hasan’ın insansız hava aracı saldırısında hayatını kaybettiği bildirildi.",
+      "2026-12-30|Hürmüz’de tanker güvenliği yeniden gündemde|UKMTO, boğaza giren bir tankere tanımlanamayan mühimmat isabet ettiğini açıkladı. İran da iki tankerde patlama olduğunu duyurdu.",
+      "2026-12-30|Kiev’de yeni hava saldırısı ve elektrik kesintileri yaşandı|Rus saldırılarında binalar hasar gördü ve kentte yeni elektrik kesintileri bildirildi. Saldırılar planlanan ateşkes öncesinde gerçekleşti.",
+      "2026-12-30|Çin Scarborough Sığlığı çevresinde devriye yaptı|Çin ordusu, Filipinler’in de hak iddia ettiği bölgede hava ve deniz devriyesi düzenlediğini açıkladı. Güney Çin Denizi’ndeki gerilim sürüyor.",
+      "2026-12-30|Kuzey Kaliforniya’da kar fırtınası ve sel etkili oldu|Kış fırtınası kıyılarda taşkınlara, dağlarda tipi koşullarına yol açtı. Yılbaşı ulaşımı ve elektrik altyapısı için uyarılar yapıldı."
+    ],
+    "turkiye": [
+      "2026-12-31|Erzurum’da tur otobüsü kazası 23 can aldı|Otobüsün şarampole devrilmesi sonucu ilk belirlemelere göre 23 kişi öldü, 25 kişi yaralandı. Kazayla ilgili soruşturma başlatıldı.",
+      "2026-12-31|Adalet Bakanlığı 1.000 hakim ve savcı yardımcısı alacak|Adalet Bakanı Akın Gürlek sınav ilanının yayımlandığını açıkladı. Alım, yargı teşkilatındaki insan kaynağını artırmayı hedefliyor.",
+      "2026-12-31|Akaryakıtta otomatik ÖTV artışı durduruldu|Ocak-haziran 2027 döneminde uygulanması gereken otomatik özel tüketim vergisi artışı durduruldu. Karar pompa fiyatlarındaki artış baskısını sınırlamayı amaçlıyor.",
+      "2026-12-31|İki uluslararası anlaşma Resmî Gazete’de yayımlandı|Cumhurbaşkanı onayının ardından Türkiye’nin imzaladığı iki milletlerarası anlaşma yürürlüğe girdi. Metinler resmî ilişkiler ve yükümlülükler bakımından bağlayıcı hale geldi.",
+      "2026-12-31|Bakan Tekin META’ya dava açılacağını açıkladı|Milli Eğitim Bakanı, çocukların gelişimini olumsuz etkilediğini savunduğu META uygulamaları için hukuki süreç başlatılacağını söyledi.",
+      "2026-12-31|Filistin’e destek yürüyüşü için güvenlik hazırlığı yapıldı|Kabine üyeleri 1 Ocak’ta Galata Köprüsü’nde yapılacak yürüyüşe destek mesajları yayımladı. İstanbul’da ulaşım ve güvenlik düzenlemeleri bekleniyor.",
+      "2026-12-31|Dışişleri Mozambik’teki terör saldırısını kınadı|Bakanlık açıklamasında saldırı nedeniyle başsağlığı dileği iletildi ve terörle mücadelede uluslararası dayanışma vurgulandı.",
+      "2026-12-30|Yılbaşı tedbirlerinde 310 bin güvenlik personeli görevlendirildi|İçişleri Bakanlığı 18.204 uygulama noktasında 30 Aralık–1 Ocak arasında yoğun güvenlik planı uygulandığını açıkladı.",
+      "2026-12-30|Van Muradiye’de deprem konteynerleri kuruluyor|20 ve 21 Aralık depremlerinden etkilenen mahallelerde elektrik ve iç donanımı tamamlanan konteynerler ailelere hazırlanıyor.",
+      "2026-12-30|Tunceli ve Van’da kar nedeniyle eğitime ara verildi|Ovacık, Bahçesaray ve Başkale’de olumsuz hava koşulları nedeniyle eğitim durduruldu. Taşımalı eğitim için de yerel kararlar alındı."
+    ],
+    "ekonomi": [
+      "2026-12-31|Kurumlar vergisi istisnası sıfıra indirildi|İştirak hisseleri ve belirli menkul kıymet satış kazançlarına uygulanan yüzde 50 kurumlar vergisi istisnası kaldırıldı.",
+      "2026-12-31|Devlet tahvili gelirlerinde sıfır tevkifat uzatıldı|Devlet tahvili, Hazine bonosu ve kira sertifikası gelirlerine uygulanan yüzde sıfır tevkifat 31 Aralık 2027’ye kadar uzatıldı.",
+      "2026-12-31|BDDK değerleme ve kredi sınırlarını yükseltti|Bankaların gayrimenkul değerleme ve kredi işlemlerindeki parasal sınırlar güncellendi. Karar, bankacılık işlemlerindeki limitleri ekonomik koşullara uyarlıyor.",
+      "2026-12-31|Trump rafine bakıra gümrük vergisi getirdi|ABD, rafine bakır ithalatına 1 Ocak 2027’den itibaren yüzde 15, 2028’den itibaren yüzde 30 vergi uygulayacağını açıkladı.",
+      "2026-12-31|Hindistan hisseleri yılı kayıpla kapatmaya hazırlanıyor|Reuters, Hindistan borsasının 2026’yı 11 yıl sonra ilk yıllık kayıpla tamamlamaya yaklaştığını bildirdi.",
+      "2026-12-31|Piyasalar yapay zekâ ve faiz risklerini izliyor|Reuters’a göre yılın son işlem gününde hisse piyasaları yatay seyrederken dolar güçlü kaldı. Yapay zekâ yatırımlarının sürdürülebilirliği tartışılıyor.",
+      "2026-12-30|Fed tutanaklarında ek faiz artışı sinyali çıktı|Fed’in son toplantı tutanakları, yetkililerin çoğunun ek artış beklediğini ve bazı üyelerin 25 baz puandan daha büyük artışlara açık olduğunu gösterdi.",
+      "2026-12-30|Borsa İstanbul güne yükselişle başladı|BIST 100 endeksi güne yüzde 0,24 artışla 11.503,99 puandan başladı. Yıl sonu düşük likiditesi fiyat hareketlerini büyütebilir.",
+      "2026-12-30|ABD petrol stokları 8,5 milyon varil arttı|API verileri haftalık ham petrol stoklarında beklenmedik artış gösterdi. Brent fiyatı jeopolitik risklere rağmen geriledi.",
+      "2026-12-30|Türkiye’de elektrikli araç şarj tüketimi yüzde 79,6 arttı|EPDK verilerine göre kasımda şarj istasyonlarının elektrik tüketimi 90.318 megavatsaat oldu. Artış şebeke planlaması ihtiyacını büyütüyor."
+    ],
+    "teknoloji": [
+      "2026-12-31|Anthropic yeni yılda güvenlik yatırımlarını artıracak|CEO Dario Amodei, yapay zekâ güvenliğinin şirketin en önemli önceliklerinden biri olacağını açıkladı.",
+      "2026-12-31|İtalyan finans kuruluşlarını etkileyen siber saldırı soruşturuluyor|Reuters’a göre bir bilişim hizmet sağlayıcısına yapılan saldırı onlarca İtalyan finans şirketini etkiledi. Saldırının kapsamı araştırılıyor.",
+      "2026-12-31|Belçika ve Hollanda bankaları siber tehditler nedeniyle hizmetleri sınırladı|Reuters, bazı bankaların tehditler sürerken belirli hizmetlerde kısıtlamaya devam ettiğini bildirdi.",
+      "2026-12-30|Google Gemini model kodlarının çalındığını açıkladı|Saldırganların iki Gemini modelinin kodunu test ortamından kopyaladığı bildirildi. Google müşteri ve eğitim verilerine erişim bulgusu olmadığını açıkladı.",
+      "2026-12-30|PaperCut kritik açıklar için güncelleme yayımladı|İnternete açık baskı sunucularının hedeflendiği saldırılar sonrası NG ve MF ürünleri güncellendi. Yöneticilere eski erişimleri inceleme çağrısı yapıldı.",
+      "2026-12-30|Ansible Galaxy’de tedarik zinciri ihlali bildirildi|StepSecurity, GitHub OAuth bilgilerini hedefleyen kötü amaçlı otomasyon koleksiyonlarının platforma yüklendiğini bildirdi.",
+      "2026-12-30|Mailcow SOGo açığı için acil uyarı yaptı|SOGo bileşenindeki zafiyetin posta kutularını açığa çıkarabileceği bildirildi. Önceki güncellemeleri kuran yöneticilerin yeniden kontrol yapması gerekiyor.",
+      "2026-12-30|Nvidia müşterileri Google ve AMD çiplerine yöneliyor|Reuters’ın sektör görüşmelerine göre bazı büyük müşteriler alternatif yapay zekâ hızlandırıcılarına daha açık hale geldi.",
+      "2026-12-30|Kia ABD’de 92.940 aracı geri çağırıyor|Gösterge paneli arızası nedeniyle yapılan geri çağırma, araç güvenliği ve üretici yazılım kontrollerini gündeme taşıdı.",
+      "2026-12-30|Türkiye’de yerli ultrason teslimatları ocakta başlayacak|TÜSEB, Türkiye’de geliştirilen ultrason cihazlarının hastanelere teslimine ocak ayında başlanacağını açıkladı."
+    ],
+    "saglik": [
+      "2026-12-31|Erzurum otobüs kazasında 25 kişi yaralandı|Kaza sonrası yaralılar çevredeki hastanelere sevk edildi. Olay, yılbaşı dönemindeki şehirlerarası ulaşım güvenliğini yeniden gündeme getirdi.",
+      "2026-12-31|Yeni yıl sağlık hizmetleri için nöbet planı uygulanıyor|Sağlık Bakanlığı 1 Ocak yoğunluğu için acil servis, ambulans ve hastane personel planlarını sürdürüyor. Büyük kentlerde başvuru artışı bekleniyor.",
+      "2026-12-30|Wisconsin’de kızamık vakaları 3 bini aştı|Eyalet sağlık birimi bir haftada 105 yeni vaka bildirdi. Hastaneye yatırılanların sayısı 82’ye, ölümler dörde çıktı.",
+      "2026-12-30|ABD’de grip etkinliği yüksek seyrediyor|CDC’nin güncel raporunda mevsimsel grip etkinliğinin ülke genelinde yüksek kaldığı belirtildi. Tatil nedeniyle sonraki haftalık rapor 5 Ocak’ta yayımlanacak.",
+      "2026-12-30|Bangladeş’te 24 saatte 248 dang hastası hastaneye yattı|Sağlık Hizmetleri Genel Müdürlüğü yeni yatışları açıkladı. Aynı dönemde dang kaynaklı yeni ölüm bildirilmedi.",
+      "2026-12-30|Nijerya’da kolera ekipleri yerel kapasiteyi güçlendirdi|WHO, 2026 salgınında 70 sağlık çalışanının tedavi ve vaka takibine destek verdiğini bildirdi.",
+      "2026-12-30|Gazze’de sel 12 sağlık tesisini etkiledi|Kış fırtınalarının hastaneler, klinikler ve ambulans tesislerinde hasara yol açtığı bildirildi. Bazı sahra hastanesi birimleri geçici olarak hizmet dışı kaldı.",
+      "2026-12-30|Tanzanya Kagera’da sel sonrası iki kişi aranıyor|27 Aralık’ta başlayan taşkınlarda can kaybı ve yerinden edilme yaşandı. Kızılhaç, iki kayıp kişi için aramanın sürdüğünü açıkladı.",
+      "2026-12-30|Endonezya’da kuvvetli yağış ve su baskını uyarısı yapıldı|BMKG, Arafura Denizi’ndeki sistem nedeniyle Sumatra ve çevresinde yoğun yağış riskine dikkat çekti.",
+      "2026-12-30|Tazmanya’da yangın ekipleri rüzgâr değişimine hazırlanıyor|Flinders Adası ve Launceston çevresindeki yangınlarda rüzgâr yönünün değişmesi müdahaleyi zorlaştırdı."
+    ],
+    "erken": [
+      "2026-12-31|İspanya göç yollarında 5.735 ölüm bildirildi|Caminando Fronteras raporuna göre 1 Ocak–15 Aralık arasında İspanya’ya ulaşmaya çalışırken 5.735 kişi öldü. Ölenlerin 510’unun çocuk olduğu bildirildi.",
+      "2026-12-31|Sudan’daki çatışmalar bölgesel yayılma riski taşıyor|Gedaref çevresinde Sudan-Etiyopya sınırındaki gerilim ve insansız hava aracı saldırıları insani erişimi zorlaştırıyor.",
+      "2026-12-31|Küba’da enerji kesintileri gıda üretimini zorluyor|FAO değerlendirmesine göre enerji sıkıntısı ve kasırgaların biriken etkileri kırsal üretimi ve aile gelirlerini baskılıyor.",
+      "2026-12-30|Yemen’in Taiz kentine tıbbi yardım ulaştı|Uluslararası Kızılhaç Komitesi üç hastane ve dokuz sağlık merkezine cerrahi malzeme taşıdı. Bu, kasım ayından bu yana ikinci sevkiyat.",
+      "2026-12-30|Ekvador Esmeraldas’ta taşkın ve petrol sızıntısı birleşti|24–25 Aralık yağışları heyelan ve taşkınlara neden olurken iki nehirde petrol sızıntısı bildirildi.",
+      "2026-12-30|Fiji kuraklığı için Güney Kore 500 bin dolar yardım açıkladı|El Niño bağlantılı kuraklıktan etkilenen ailelere insani destek sağlanacağı duyuruldu.",
+      "2026-12-30|Kuzey Kivu’da yerel diyalog merkezi açıldı|BM barış gücü, yerinden edilme ve topluluk gerilimlerinin arttığı Nyiragongo’da anlaşmazlıkların görüşülebileceği merkezi duyurdu.",
+      "2026-12-30|Kuzeybatı Suriye’de aileler kışı çadırlarda geçiriyor|Evleri yıkılan ve köylerine dönemeyen ailelerin kamplardaki yaşamı ağır kış koşulları ve azalan hizmetler nedeniyle zorlaşıyor.",
+      "2026-12-30|Vietnam’da tayfun müdahalesi için dersler çıkarıldı|BM değerlendirmesi, 2025’te 11 tayfun ve tropikal sistemin ülkeyi etkilediğini ve üç uluslararası yardım talebi yapıldığını belirtti.",
+      "2026-12-31|Elektronik cihaz bandrol bedelleri değişmedi|Resmî Gazete kararıyla ticari olmayan telefon, televizyon ve radyo ithalatında 2027 maktu bedellerinin değişmediği duyuruldu."
+    ]
+  },
+  "watch": [
+    "Hürmüz ve Kızıldeniz’de tanker güvenliği ve yeni denizcilik uyarıları",
+    "Rusya-Ukrayna 48 saatlik ateşkesin sahada uygulanması",
+    "Rusya-Ukrayna esir takasının kalan aşamalarının tamamlanması",
+    "Riyad’a yönelik füze tehdidinin yeni saldırıya dönüşüp dönüşmemesi",
+    "Küba operasyonu sonrası ABD Kongresi ve Havana’dan gelecek kararlar",
+    "Erzurum otobüs kazasının soruşturması ve yaralıların sağlık durumu",
+    "1 Ocak’ta akaryakıt ÖTV kararının pompa fiyatlarına yansıması",
+    "Fed tutanakları sonrası faiz ve dolar hareketinin Türkiye piyasalarına etkisi",
+    "Kaliforniya ve Endonezya’daki fırtına ve taşkın uyarılarının seyri",
+    "Yılbaşı gecesi Türkiye’de ulaşım, güvenlik ve acil sağlık yoğunluğu"
+  ],
+  "prices": {},
+  "ports": [
+    "2026-12-31T10:20",
+    85,
+    75,
+    45,
+    30,
+    30,
+    25,
+    15,
+    15
+  ]
+}
