@@ -86,7 +86,53 @@
     "Queensland’da sıcak hava uyarısının hafta sonunda devam edeceği bölgeler",
     "Galata’daki yürüyüş sonrasında köprü ve çevresindeki toplu taşıma hatlarının normal güzergâha dönüşü"
   ],
-  "prices": {},
+  "prices": {
+    "gram": [
+      6078,
+      "2027-01-01T10:27:19",
+      "ok"
+    ],
+    "gumus": [
+      76.91,
+      "2027-01-01T10:27:05",
+      "ok"
+    ],
+    "ajda": [
+      56720,
+      "2027-01-01T10:27:19",
+      "ok"
+    ],
+    "resat": [
+      40830,
+      "2027-01-01T10:27:19",
+      "ok"
+    ],
+    "ceyrek": [
+      9910,
+      "2027-01-01T10:27:19",
+      "ok"
+    ],
+    "kg": [
+      76939.95,
+      "2027-01-01T10:27:05",
+      "ok"
+    ],
+    "benzin": [
+      77.6,
+      "2027-01-01T10:15",
+      "ok"
+    ],
+    "motorin": [
+      84.4,
+      "2027-01-01T10:15",
+      "ok"
+    ],
+    "lpg": [
+      47.36,
+      "2027-01-01T10:15",
+      "ok"
+    ]
+  },
   "ports": [
     "2027-01-01T09:19",
     85,
