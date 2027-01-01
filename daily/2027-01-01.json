@@ -1,0 +1,41 @@
+{
+  "date": "2027-01-01",
+  "news": {
+    "dunya": [
+      "2027-01-01|ABD, Küba’da mahsur kalan vatandaşları için tahliye hazırlığı yapıyor|ABD Başkanı Donald Trump, Amerikan saldırılarının ardından Küba’dan ayrılamayan vatandaşları için çalışma başlattıklarını söyledi. Tahliye takvimi henüz açıklanmadı.",
+      "2027-01-01|Tayvan lideri, Trump’ın çip üretimine ilişkin sözlerine itiraz etti|Lai Ching-te, Tayvan’ın yarı iletken üretimini Çin’e mal eden ifadeleri reddetti. Ada yönetimi, sektörün gelişiminde yerel şirketlerin ve araştırma kurumlarının rolünü vurguladı.",
+      "2027-01-01|Litvanya, AB Konseyi dönem başkanlığını devraldı|AB Konseyi takvimine göre İrlanda’nın altı aylık dönemi sona erdi. Litvanya haziran sonuna kadar üye ülkeler arasındaki müzakerelere başkanlık edecek."
+    ],
+    "turkiye": [
+      "2026-12-31|Ankara, İsrail’in Suriye’nin güneyindeki saldırılarını kınadı|Dışişleri Bakanlığı, Dera ve Kuneytra’daki saldırıların durdurulmasını istedi. Bakanlık, İsrail’e 1974 tarihli kuvvetlerin ayrıştırılması anlaşmasına uyma çağrısını yineledi."
+    ],
+    "ekonomi": [
+      "2027-01-01|Umman açıklarında bir tankerde patlama meydana geldi|İngiltere Deniz Ticaret Operasyonları merkezi, Suhar’ın dokuz deniz mili kuzeyindeki olayda yaralanma bildirilmediğini açıkladı. Merkez, bölgeden geçen gemilere şüpheli hareketleri bildirme çağrısı yaptı.",
+      "2026-12-31|TMO, ocak ayında satışa açılacak hububat stoklarını genişletti|Toprak Mahsulleri Ofisi, birinci kalite buğdayı, elektronik ürün senedine bağlı 2026 hasadını ve kapalı depolarındaki stokları satış programına aldı. Karar, alıcıların erişebileceği ürün çeşitlerini artırıyor."
+    ],
+    "teknoloji": [
+      "2026-12-31|Teknoparklarda uzaktan çalışma teşviki için yeni oran belirlendi|Sanayi ve Teknoloji Bakanlığı, teknoparklar ile Ar-Ge ve tasarım merkezlerinde mevcut uygulamanın mart sonuna kadar süreceğini açıkladı. Nisandan itibaren teşvik kapsamındaki tüm personel için oran yüzde 80 olacak."
+    ],
+    "saglik": [
+      "2026-12-31|DSÖ, Urumçi’deki üç MERS vakasının kaynağını araştırıyor|Dünya Sağlık Örgütü, üç hastanın birbiriyle bağlantısının saptanamadığını açıkladı. Takibi tamamlanan temaslılarda yeni vaka bildirilmedi, belirti göstermeyen bir yakındaki antikor bulgusu inceleniyor."
+    ],
+    "erken": []
+  },
+  "watch": [
+    "Küba’dan ayrılmak isteyenler için tahliye uçuşu veya güvenli çıkış koridoru duyurulacak mı?",
+    "Umman açıklarındaki tankerde hasar veya sızıntı saptanırsa UKMTO’nun yayımlayacağı seyir uyarıları",
+    "Dera ve Kuneytra’da yeni saldırı, sivil kayıp ya da ateşkes hattında değişiklik bildirilip bildirilmeyeceği"
+  ],
+  "prices": {},
+  "ports": [
+    "2027-01-01T09:19",
+    85,
+    70,
+    45,
+    15,
+    15,
+    10,
+    15,
+    0
+  ]
+}
