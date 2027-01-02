@@ -1,0 +1,50 @@
+{
+  "date": "2027-01-02",
+  "news": {
+    "dunya": [
+      "2027-01-02|ABD ve İsrail İran’a ortak saldırı düzenledi|Reuters ve AP’nin aktardığı saldırılarda İran’daki çok sayıda hedef vuruldu; bölgesel savaş riski hızla yükseldi.",
+      "2027-01-02|İran, ABD üslerine misilleme İHA operasyonu başlattığını açıkladı|İran ordusu Fecr operasyonuyla bölgedeki ABD üslerini hedef aldığını duyurdu; Körfez güvenliği alarma geçti.",
+      "2027-01-02|Fordo nükleer tesisine saldırı bildirildi|İran Atom Enerjisi Kurumu, Kum’daki Fordo tesisinin ABD ve İsrail tarafından vurulduğunu açıkladı; hasarın boyutu henüz netleşmedi.",
+      "2027-01-02|Katar’daki ABD vatandaşlarına sığınma çağrısı yapıldı|Doha Büyükelçiliği personeline yerinde korunma talimatı verdi ve rutin konsolosluk hizmetlerini durdurdu.",
+      "2027-01-02|İran liderliği toplantısının hedef alındığı iddia edildi|ABD Başkanı Trump, İran lideri ve Devrim Muhafızları komutanının bulunduğu toplantının vurulduğunu ileri sürdü; iddia bağımsız olarak doğrulanmadı.",
+      "2027-01-02|Rusya-Ukrayna geçici ateşkesi sona erdi|Yılbaşı için ilan edilen 48 saatlik ateşkes tamamlandı; taraflar çatışmaların yeniden başlamasına ilişkin karşılıklı suçlamalarda bulundu.",
+      "2027-01-01|Gazze’de yeni yıl saldırılarında 20 Filistinli öldü|AA’nın aktardığı can kaybı, ateşkes tartışmaları sürerken sivillerin korunmasına ilişkin uluslararası baskıyı artırdı.",
+      "2027-01-01|Lübnan’ın güneyinde bomba yüklü İHA saldırıları bildirildi|İsrail ordusunun Nabatiye çevresinde beş İHA’yı infilak ettirdiği bildirildi; bölgedeki ateşkes kırılganlığını koruyor.",
+      "2027-01-01|Fransa’da Eric Fırtınası 550 bin haneyi elektriksiz bıraktı|Şiddetli hava koşulları ulaşım ve enerji altyapısında kesintilere yol açtı; onarım çalışmaları sürüyor.",
+      "2027-01-01|Avrupa yılbaşı kutlamalarında ölü ve yaralılar oldu|AA, çeşitli ülkelerde 4 kişinin öldüğünü, en az 450 kişinin yaralandığını ve 900’den fazla gözaltı yapıldığını bildirdi."
+    ],
+    "turkiye": [
+      "2027-01-02|Türkiye Kahire Büyükelçisi bölgesel istikrar için Mısır’la kararlılık mesajı verdi|Salih Mutlu Şen, iki ülke ilişkilerinin tüm alanlarda ilerlediğini ve ortak istikrar vizyonunun sürdüğünü söyledi.",
+      "2027-01-01|AFAD 2026’da Türkiye ve çevresinde 38 bin 156 deprem kaydetti|Kurum, yıl boyunca büyüklükleri 0,5 ile 5,9 arasında değişen sarsıntıların kayda geçtiğini açıkladı.",
+      "2027-01-01|Doğu Anadolu’da kar sonrası dondurucu soğuklar etkili oldu|Erzurum, Kars, Ardahan ve Ağrı’da ulaşım ve günlük yaşam için soğuk hava uyarıları yapıldı.",
+      "2027-01-01|Galata Köprüsü’nde Filistin’e destek eylemi düzenlendi|TÜGVA öncülüğündeki eylemde Gazze’deki siviller için ateşkes ve insani yardım çağrısı yapıldı.",
+      "2027-01-01|Dışişleri Bakanı Fidan Filistin dayanışmasının süreceğini söyledi|Fidan, İstanbul’daki eylem sonrası Filistin özgürlüğüne kadar desteğin devam edeceğini belirtti.",
+      "2027-01-01|Kadın basketbol derbisinin disiplin cezaları açıklandı|TBF, Galatasaray ve Fenerbahçe’ye beşer maç seyircisiz oynama ve para cezaları verdi.",
+      "2027-01-01|New York’taki kamyon patlamasında 8 kişi yaralandı|ABD’deki olay Türkiye’nin dış temsilcilikleri tarafından takip edilen güvenlik gelişmeleri arasına girdi.",
+      "2027-01-01|Türkiye’nin Kahire Büyükelçiliği bölgesel temasları sürdürdü|Büyükelçi Şen, Mısır’la siyasi ve ekonomik ilişkilerin genişletilmesine yönelik görüşmelerin devam ettiğini açıkladı.",
+      "2027-01-01|AA 2026 Yılın Kareleri oylamasını başlattı|Anadolu Ajansı, geçen yılın önemli gelişmelerini belgeleyen fotoğrafları kamuoyunun oyuna sundu.",
+      "2027-01-01|Türkiye’de yılbaşı güvenlik ve ulaşım tedbirleri uygulandı|Kamu kurumları, yoğun seyahat ve etkinlik döneminde şehirlerarası yollar ile kent merkezlerinde kontrolleri artırdı."
+    ],
+    "ekonomi": [
+      "2027-01-01|Şimşek 2027 önceliklerini yatırım, istihdam ve ihracat olarak açıkladı|Hazine ve Maliye Bakanı, üretim kapasitesini ve dış satımı destekleyen politikaların yeni yılda sürdürüleceğini söyledi.",
+      "2027-01-01|Kanatlı eti üretimindeki duruş girişiminin arzı kesmesi beklenmiyor|Tarım ve Orman Bakanlığı, üreticilerin mevcut katılım düzeyiyle beyaz et arzında kesinti öngörülmediğini bildirdi.",
+      "2027-01-01|TEİAŞ 14 santrale 1,087 milyar lira kapasite ödemesi yapacak|Kasım dönemi ödemesi elektrik üretim tesislerinin kapasite mekanizması kapsamında duyuruldu.",
+      "2027-01-01|Bayraktar petrol ve doğal gaz aramalarının süreceğini açıkladı|Enerji Bakanı, Karadeniz’deki sonuçların ardından başka coğrafyalarda da arama faaliyetlerinin devam edeceğini belirtti.",
+      "2027-01-01|Türkiye enerji ve madencilikte uluslararası işbirliğini genişletti|Bakanlık, 2026’da arz güvenliği ve yatırım hedefleri için yeni anlaşmalar yapıldığını açıkladı.",
+      "2027-01-01|Avrupa’da havayolu maliyetleri 2027 bilet fiyatlarını baskılıyor|Yakıt ve işletme giderlerindeki artış, küçük havayollarını zorlarken büyük grupların fiyatları yüksek tutmasına yol açıyor.",
+      "2027-01-01|Ulaştırma Bakanlığı 161 köprü ve 21 tünelin tamamlandığını açıkladı|2026 yatırımlarında 28,7 kilometre köprü ve 62,8 kilometre tünel hizmete alındı.",
+      "2027-01-01|Türkiye’de demiryolları 2026’da yaklaşık 294 milyon yolcu taşıdı|Ulaştırma Bakanı, yüksek hızlı, anahat, bölgesel ve kent içi hatların toplam yolcu verisini paylaştı.",
+      "2027-01-01|Küresel enerji piyasaları İran saldırıları sonrası risk primiyle karşı karşıya|Hürmüz çevresindeki güvenlik riski petrol taşımacılığında maliyet ve sigorta baskısını artırdı.",
+      "2027-01-01|Kripto platformu Relay Protocol rotasını güvenlik olayı sonrası kapattı|Binance Wallet, zincirler arası köprüdeki olay nedeniyle ilgili işlem rotasını devre dışı bıraktığını duyurdu."
+    ],
+    "teknoloji": [],
+    "saglik": [],
+    "erken": []
+  },
+  "watch": [
+    "İran saldırılarının Hürmüz trafiğine etkisi",
+    "Katar ve Körfez’de güvenlik uyarılarının seyri",
+    "Fordo tesisindeki hasarın bağımsız teyidi"
+  ],
+  "prices": {}
+}
