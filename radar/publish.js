@@ -1,5 +1,14 @@
 (function radar(tools){
 'use strict';
+const quoteKeys=['xau','gram','xag','gumus','ajda','resat','ceyrek','kg','brent','benzin','motorin','lpg'];
+const exchangeKeys=['xau','xag','brent'];
+// Scheduled checks run mornings in Istanbul. A verified same-day quote always takes precedence.
+function marketStatus(issue){
+  const weekend=[0,6].includes(new Date(issue.date+'T12:00:00Z').getUTCDay());
+  const prices=issue.prices||{};
+  const closed=exchangeKeys.filter(k=>!prices[k]&&(weekend||issue.closedMarkets?.includes(k)));
+  return {closed,missingPrices:quoteKeys.filter(k=>!prices[k]&&!closed.includes(k)),weekend};
+}
 function prepare(input,day,now,old=null) {
   // ISO dates and local clock times are Turkey time. Inputs contain editorially verified facts only.
   const validDate = d => /^\d{4}-\d\d-\d\d$/.test(d) && Number.isFinite(Date.parse(d)) && new Date(d).toISOString().slice(0,10)===d;
@@ -39,6 +48,12 @@ function prepare(input,day,now,old=null) {
       issue.prices[key]=[value,time,'ok',...(key==='brent'?[series]:[])];
     }
   }
+  // Only explicit, verified closures of exchange instruments are accepted on weekdays.
+  // Never mark retail/fuel closed merely because an exchange is closed.
+  if(input.closedMarkets!==undefined && (!Array.isArray(input.closedMarkets)||input.closedMarkets.some(k=>!exchangeKeys.includes(k))))
+    ignored.push('closedMarkets: geçersiz piyasa anahtarı');
+  const closedMarkets=exchangeKeys.filter(k=>!issue.prices[k] && [old?.closedMarkets,input.closedMarkets].some(a=>Array.isArray(a)&&a.includes(k)));
+  if(closedMarkets.length)issue.closedMarkets=closedMarkets;
   for(const item of [old?.ports,input.ports]){
     if(!Array.isArray(item)||item.length!==9)continue;
     const [stamp,...scores]=item;
@@ -52,13 +67,18 @@ function prepare(input,day,now,old=null) {
   return {issue,counts,stories:seen.size,watch:issue.watch.length,quotes:Object.keys(issue.prices),ignored};
 }
 
-function markets(prices) {
-  const p={...prices};
+function markets(issue) {
+  const p={...issue.prices};
+  const status=marketStatus(issue);
   if(p.xau && p.xag && p.xau[1]===p.xag[1])p.ratio=[p.xau[0]/p.xag[0],p.xau[1]];
   const fmt=v=>v.toLocaleString('tr-TR',{minimumFractionDigits:2, maximumFractionDigits:2});
   function value(key,unit) {
     const row=p[key];
-    if(!row)return `<div class="dv-price unpriced">Güncel veri doğrulanamadı</div>`;
+    if(!row){
+      const closed=status.closed.includes(key)||(key==='ratio'&&(status.closed.includes('xau')||status.closed.includes('xag')));
+      const note=closed?(status.weekend?'Piyasa kapalı · Hafta sonu':'Piyasa kapalı · Piyasa tatili'):'Güncel veri doğrulanamadı';
+      return `<div class="dv-price unpriced">${note}</div>`;
+    }
     const [v,t]=row;
     return `<div class="dv-price">${fmt(v)} <small>${unit}</small></div><p class="dv-sub"><time datetime="${t}+03:00">${t.slice(11,16)} TSİ</time></p>`;
   }
@@ -102,7 +122,7 @@ function render(template,issue,dates,archiveMode=false){
   const watch=follow.map((x,i)=>{let l=i<3?'red':'amber';return `<tr data-level="${l}"><td>${x}</td><td><span class="flag ${l}">${i<3?'Çok yüksek':'Yüksek'}</span></td></tr>`}).join('')||'<tr><td colspan="2">Takip gündemi henüz netleşmedi.</td></tr>';
   const signals=highlights.map(x=>`<a href="#${x.k}" class="signal"><small>${labels[x.k].toLocaleUpperCase('tr')}</small><strong>${x.h}</strong><p>${x.b}</p></a>`).join('');
   const focus=follow.slice(0,2).map(x=>`<div class="risk-metric"><p>${x}</p></div>`).join('')||`<div class="risk-metric"><p>${main.h}</p></div>`;
-  const vars={url,share:'https://wa.me/?text='+encodeURIComponent('RADAR | '+date+'\n'+url),date,day:dt(day,{weekday:'long'}),title:main.h,lead:main.b,focus,signals,news,watch,prices:markets(issue.prices),archive};
+  const vars={url,share:'https://wa.me/?text='+encodeURIComponent('RADAR | '+date+'\n'+url),date,day:dt(day,{weekday:'long'}),title:main.h,lead:main.b,focus,signals,news,watch,prices:markets(issue),archive};
   const html=template.replace(/{{(\w+)}}/g,(_,key)=>{if(!(key in vars))throw Error('Şablon: '+key);return vars[key]});
   if(!html.includes(`<title>RADAR | ${date}`)||!html.includes('https://wa.me/')||!html.includes(path(day))||
      html.split('class="story"').length-1!==stories.length||html.split('<tr data-level=').length-1!==follow.length||
@@ -142,7 +162,7 @@ function api(tools,wait=ms=>new Promise(r=>setTimeout(r,ms))){
     return {day,sha,tree,dates,old,template,data,archive,homeOK,archiveOK,json,saved,home};
   }
   const info=s=>({date:s.day,sha:s.sha,latest:s.dates[0],home:s.homeOK,archive:s.archiveOK,
-    counts:s.old?Object.values(s.old.news).map(a=>a.length):[],watch:s.old?.watch.length??0,quotes:Object.keys(s.old?.prices||{})});
+    counts:s.old?Object.values(s.old.news).map(a=>a.length):[],watch:s.old?.watch.length??0,quotes:Object.keys(s.old?.prices||{}),...marketStatus(s.old||{date:s.day,prices:{}})});
   async function write(input){
     for(let i=0;i<3;i++){
       const s=await snapshot();
@@ -198,7 +218,7 @@ function api(tools,wait=ms=>new Promise(r=>setTimeout(r,ms))){
     }while(Date.now()<=until);
     return result;
   }
-  return {today,prepare,render,inspect:async()=>info(await snapshot()),write,deploy};
+  return {today,prepare,render,marketStatus,inspect:async()=>info(await snapshot()),write,deploy};
 }
 return api(tools);
 })

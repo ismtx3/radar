@@ -24,6 +24,36 @@ assert(html.includes('reports/RADAR_2026-12-31.html'));
 const late=client.prepare({date:day,prices:{xag:quote(31,day+'T10:01'),xau:quote(1,day+'T09:58')}},day,now,p.issue);
 assert.equal(late.issue.prices.xau[0],3000);
 assert(!client.render(template,late.issue,[]).includes(' <small>kat'));
+
+const sat='2027-01-02', sun='2027-01-03', mon='2027-01-04';
+const forDay=(d,extra={})=>({date:d,news:{dunya:[d+'|Güncel test|Bülten']},...extra});
+const timeFor=d=>Date.parse(d+'T11:00:00+03:00');
+for(const d of [sat,sun]){
+  const x=client.prepare(forDay(d),d,timeFor(d)).issue;
+  assert.equal(client.marketStatus(x).closed.join(','),'xau,xag,brent');
+  assert.equal(client.marketStatus(x).missingPrices.length,9);
+  const h=client.render(template,x,[]);
+  assert.equal(h.split('Piyasa kapalı · Hafta sonu').length-1,4);
+  assert.equal(h.split('Güncel veri doğrulanamadı').length-1,9);
+  const y=client.prepare({date:d,prices:{gram:[100,d+'T10:00','ok'],benzin:[50,d+'T10:00','ok'],xau:[3000,d+'T01:00','ok']}},d,timeFor(d),x).issue;
+  assert.equal(client.marketStatus(y).closed.join(','),'xag,brent');
+  assert.equal(client.marketStatus(y).missingPrices.length,7);
+  assert(client.render(template,y,[]).includes('3.000,00 <small>USD / ons'));
+}
+const weekday=client.prepare(forDay(mon),mon,timeFor(mon)).issue;
+assert.equal(client.marketStatus(weekday).missingPrices.length,12);
+assert.equal(client.marketStatus(weekday).closed.length,0);
+const holiday=client.prepare({date:mon,closedMarkets:['brent','gram']},mon,timeFor(mon),weekday);
+assert.equal(holiday.ignored.length,1);
+assert.equal(client.marketStatus(holiday.issue).closed.join(','),'brent');
+assert(client.render(template,holiday.issue,[]).includes('Piyasa kapalı · Piyasa tatili'));
+assert.equal(client.prepare({date:mon},mon,timeFor(mon),holiday.issue).issue.closedMarkets.join(','),'brent');
+const reopened=client.prepare({date:mon,prices:{brent:[80,mon+'T10:00','ok','UKOIL']}},mon,timeFor(mon),holiday.issue).issue;
+assert.equal(client.marketStatus(reopened).closed.length,0);
+assert.equal(reopened.closedMarkets,undefined);
+assert.equal(client.marketStatus(client.prepare(forDay('2027-01-05'),'2027-01-05',timeFor('2027-01-05')).issue).closed.length,0);
+console.log('PASS: weekends, per-market holidays, retail/fuel independent, same-day quote precedence and no carryover');
+
 async function test(){
   let files={'radar/template.html':template,'index.html':'Eski yayın','reports/RADAR_2020-12-31.html':'Arşiv'}, staged,head=1,writes=0,refCalls=0,deployRetries=0;
   const mock=new Proxy({},{get:(_,method)=>async p=>{
