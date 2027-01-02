@@ -37,14 +37,54 @@
       "2027-01-01|Küresel enerji piyasaları İran saldırıları sonrası risk primiyle karşı karşıya|Hürmüz çevresindeki güvenlik riski petrol taşımacılığında maliyet ve sigorta baskısını artırdı.",
       "2027-01-01|Kripto platformu Relay Protocol rotasını güvenlik olayı sonrası kapattı|Binance Wallet, zincirler arası köprüdeki olay nedeniyle ilgili işlem rotasını devre dışı bıraktığını duyurdu."
     ],
-    "teknoloji": [],
-    "saglik": [],
-    "erken": []
+    "teknoloji": [
+      "2027-01-01|Ar-Ge bölgelerinde uzaktan çalışma oranı yüzde 80’e çıkarılacak|Teknoloji geliştirme bölgeleri ile Ar-Ge ve tasarım merkezlerinde yeni uzaktan çalışma düzeni 1 Nisan’da yürürlüğe girecek.",
+      "2027-01-01|Kacır 2027 için elektrikli araç yatırım programını duyuracağını söyledi|Sanayi ve Teknoloji Bakanı, yerli bileşen ve alternatif ihracat pazarlarına odaklanan programın ocakta açıklanacağını bildirdi.",
+      "2027-01-01|ROKETSAN 2026’da küresel başarı ve rekorlar açıkladı|Şirket, roket, füze ve mühimmat teknolojilerinde ihracat ve üretim performansının arttığını duyurdu.",
+      "2027-01-01|Binance Wallet Relay Protocol rotasını devre dışı bıraktı|Üçüncü taraf zincirler arası köprüdeki güvenlik olayı sonrası riskli işlem güzergâhı kapatıldı.",
+      "2027-01-01|İran saldırıları sonrası bölgesel hava trafiği aksadı|ABD-İsrail saldırıları ve misillemeler nedeniyle Orta Doğu’da uçuş rotaları ve hava sahası kullanımı yeniden düzenleniyor.",
+      "2027-01-01|Elektrik-elektronik sektörü 2027’de 21 milyar dolar ihracat bekliyor|TET, yapay zeka, veri merkezleri ve şebeke yatırımlarının talebi artıracağını açıkladı.",
+      "2027-01-01|Türkiye’de teknoloji bölgeleri için yeni çalışma takvimi netleşti|Uzaktan çalışma süresindeki değişiklik firmaların personel planlaması ve Ar-Ge operasyonlarını etkileyecek.",
+      "2027-01-01|ASELSAN’ın insansız deniz araçları savunma fuarında sergilendi|KILIÇ otonom su altı aracı ve TUFAN insansız deniz aracı yeni deniz savunma kabiliyetleri olarak tanıtıldı.",
+      "2027-01-01|Küresel siber güvenlik gündeminde zincirler arası köprüler öne çıktı|Relay Protocol olayı, kripto ekosisteminde üçüncü taraf doğrulama ve işlem yönlendirme risklerini yeniden gündeme taşıdı.",
+      "2027-01-01|Yapay zeka ve veri merkezleri elektrik talebini artırıyor|Sektör temsilcileri enerji dönüşümü ile dijital altyapı yatırımlarının teknoloji ihracatında yeni büyüme alanı oluşturduğunu belirtti."
+    ],
+    "saglik": [
+      "2027-01-01|Endonezya Orta Sulawesi’de sel 4 can aldı, 14 kişi kayıp|Şiddetli yağışın tetiklediği sel köprüleri ve evleri yıktı; kurtarma ekipleri ulaşılamayan köylere ilerlemeye çalışıyor.",
+      "2027-01-01|Keşmir’de çığ felaketinde ölü sayısı 72’ye yükseldi|Yoğun kar ve dondurucu hava arama çalışmalarını yavaşlatırken 10 kişi için arama sürüyor.",
+      "2027-01-01|Yemen’de hava saldırısında 11 kişi öldü, 17 kişi yaralandı|Reuters’ın doğruladığı görüntüler Amran’daki yerleşim alanında ağır yıkım olduğunu gösterdi.",
+      "2027-01-01|Fransa’daki Eric Fırtınası ulaşımı ve elektriği etkiledi|Yüz binlerce hanede kesinti yaşanırken demiryolu seferlerinde iptaller ve gecikmeler görüldü.",
+      "2027-01-01|Doğu Anadolu’da soğuk hava için sağlık uyarıları yapıldı|Erzurum, Kars, Ardahan ve Ağrı’da don ve buzlanma yaşlılar ile kronik hastalar için risk oluşturuyor.",
+      "2027-01-01|AFAD’ın deprem verileri afet hazırlığının önemini gösterdi|2026’da kaydedilen 38 bin 156 sarsıntı, yapı güvenliği ve yerel müdahale kapasitesinin gündemde kalmasını sağladı.",
+      "2027-01-01|Gazze’de yeni yıl saldırıları sivillerin sağlık erişimini zorlaştırdı|20 kişinin öldüğü bildirilen saldırılar, hastaneler ve temel sağlık hizmetleri üzerindeki baskıyı artırdı.",
+      "2027-01-02|İran saldırıları sonrası Körfez’de acil durum hazırlıkları artırıldı|Katar ve çevresinde vatandaşlara kapalı alanlarda kalma, ilaç ve temel ihtiyaç hazırlama uyarıları yapıldı.",
+      "2027-01-01|Endonezya selinde tarım arazileri ve köprüler zarar gördü|Parigi Moutong’daki kurtarma çalışmaları altyapı hasarı nedeniyle yavaşlarken yeni yağış riski izleniyor.",
+      "2027-01-01|Himalaya çığ bölgesinde köy tahliyeleri sürüyor|Hindistan’daki Gurez Vadisi’nde yakın yerleşimlerden insanlar güvenli alanlara taşınıyor ve kayıplar aranıyor."
+    ],
+    "erken": [
+      "2027-01-02|İran’ın Fordo açıklaması nükleer güvenlik riskini büyüttü|Tesisin hasar durumu bilinmezken olası radyolojik sonuçlar için uluslararası izleme çağrıları güçlendi.",
+      "2027-01-02|ABD’nin Katar uyarısı bölgesel diplomatik hizmetleri durdurdu|Doha’daki rutin konsolosluk işlemlerinin askıya alınması, çatışmanın sivil hareketliliğe etkisini gösterdi.",
+      "2027-01-02|Hürmüz çevresindeki ada saldırısı deniz taşımacılığını tehdit ediyor|ABD’nin MOAB kullanıldığını açıklaması, enerji koridorundaki sigorta ve güvenlik maliyetlerini artırabilir.",
+      "2027-01-02|İran misillemesi Körfez ülkelerini çoklu tehdit altında bıraktı|Katar, Bahreyn, Kuveyt ve Suudi Arabistan’da hava savunma ve sivil korunma tedbirleri öne çıktı.",
+      "2027-01-02|İran’da Tahran okulları ve kamu kurumları uzaktan çalışmaya geçti|Valilik kararı, saldırıların eğitim ve kamu hizmetleri üzerindeki doğrudan etkisini ortaya koydu.",
+      "2027-01-01|Küba ve Nikaragua’nın Çin’den drone sistemleri aldığı bildirildi|Reuters, Latin Amerika’da savunma teknolojisi tedarikinin Çin’e kaydığına ilişkin yeni bulgular aktardı.",
+      "2027-01-01|ABD istihbaratı İran’ın kimyasal silah geliştirmesini hızlandırdığını öne sürdü|Reuters haberinde iddianın istihbarat değerlendirmesine dayandığı, bağımsız doğrulamanın sürmediği belirtildi.",
+      "2027-01-01|Irak’ta İran saldırıları en az 10 kişinin ölümüne yol açtı|Reuters, Halk Seferberlik Güçleri’ne ait noktalara yönelik saldırılar için yerel kayıplar bildirildiğini aktardı.",
+      "2027-01-01|Suudi Arabistan’da saldırı tehdidi nedeniyle erken uyarı sistemi devreye alındı|Harec kentindeki tedbir, çatışmanın Körfez’deki sivil savunma ağlarına yayıldığını gösterdi.",
+      "2027-01-01|Tayvan lideri Trump’ın Çin paylaşımına itiraz etti|Lai Ching-te, Çin ve Tayvan’ın birbirine bağlı olmadığını söyleyerek yeni yılın ilk jeopolitik gerilimlerinden birine yanıt verdi."
+    ]
   },
   "watch": [
     "İran saldırılarının Hürmüz trafiğine etkisi",
     "Katar ve Körfez’de güvenlik uyarılarının seyri",
-    "Fordo tesisindeki hasarın bağımsız teyidi"
+    "Fordo tesisindeki hasarın bağımsız teyidi",
+    "İran saldırılarının Hürmüz Boğazı ticaretine etkisi",
+    "Fordo tesisindeki hasar ve radyolojik risk açıklamaları",
+    "Katar ve Körfez ülkelerinde hava savunma uyarıları",
+    "Rusya-Ukrayna ateşkesinin ardından cephe hareketliliği",
+    "Doğu Anadolu’da don ve buzlanmanın ulaşım etkisi",
+    "Endonezya selinde kayıp kişilere ulaşma çalışmaları",
+    "Keşmir çığında arama-kurtarma ve tahliye durumu"
   ],
   "prices": {}
 }
